@@ -1,3 +1,16 @@
+## 2-1
+The Voltage between $A$ and $B$ is $V_{th} = 3\times \frac{20}{10+20}=2$,
+and the equivalent resistance between $A,B$ is $R_{th} = \frac{1}{\frac 1{10}+\frac 1{20}}=\frac{20}{3}$
+
+
+now, concat $A,B$ with a resistance of $7k\Omega$ in the original circuit, then the equivalent ressitance of $20k\Omega,7\Omega$ is $\frac{140}{27}\simeq 5.2$
+therefore, the branch voltage will be $\frac{\frac{140}{27}\times 3}{\frac{140}{27} + 10}=\frac{140\times 3}{140+270}=\frac{42}{41}\simeq 1.02$
+
+now we calculate the case of $C_T$
+
+the branch voltage will be $\frac{7\times 2}{7+\frac{20}{3}}=\frac{42}{21+20}=\frac{41}{42}\simeq 0.97 \simeq 1.02$
+
+
 ## 2.3 - A
 如影片所示，實驗使用led_iv_planA.m腳本，僅更改係數，與原係數不同細項如下
 - 電阻: $10k\Omega$
